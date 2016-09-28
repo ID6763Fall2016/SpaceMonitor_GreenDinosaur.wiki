@@ -1,9 +1,11 @@
-Welcome to the SpaceMonitor_GreenDinosaur wiki!
-
+# Files
 Main code: Space_Monitor/sm.js
 HTML/CSS folder: Space_Monitor/sm/
 Database folder: Space_Monitor/db/
 
+run with "node sm.js"
+
+# Sensor Connections
 
 | Sensor Pins  | Raspberry Pi 3 Pins | ADS1115 Pins | FTDI Pins |
 | ------------- | ------------- | -------------| -------------|
