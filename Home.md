@@ -17,4 +17,11 @@ Database folder: Space_Monitor/db/
 | DHT22 Data Pin | GPIO 4 |||
 | Photoresistor Pin 1 | GND |||
 | Photoresistor Pin 2 | 3.3 V (through 10K resistor) |A3||
-
+||3.3 V||Vin Pin |
+|| GND|| GND Pin|
+|||A0| DC Pin|
+||3.3 V|VDD Pin||
+||VDD|GND Pin||
+||SCL|SCL Pin||
+||SDA|SDA Pin||
+|||||
