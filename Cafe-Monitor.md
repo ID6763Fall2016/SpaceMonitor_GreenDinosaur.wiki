@@ -1,6 +1,8 @@
 # Files
 Main code: Space_Monitor/sm.js
+
 HTML/CSS folder: Space_Monitor/sm/
+
 Database folder: Space_Monitor/db/
 
 run with "node sm.js"
