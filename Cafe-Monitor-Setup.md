@@ -1,11 +1,14 @@
-# Files
+# How to Use the Code:
 Main code: Space_Monitor/sm.js
 
 HTML/CSS folder: Space_Monitor/sm/
 
 Database folder: Space_Monitor/db/
 
-run with "node sm.js"
+run with
+```
+node sm.js
+```
 
 # Sensor Connections
 
@@ -33,7 +36,7 @@ run with "node sm.js"
 ||GND||GND|
 
 
-####Assembly
+# Assembly
 1. Laser cut the pieces of the house template on 1/16" chipboard.
 2. Use hot glue to put together the four side walls.
   * the two pentagons and the two rectangle pieces
@@ -47,5 +50,3 @@ run with "node sm.js"
 8. Wire the breadboard with the button, resistor, and additional external wires through the hole in the side wall so that they are outside the house.
 9. Place the raspberry pi inside the house.
 10. Finally, place the two roof pieces on top of the house.
-
-##How to Use the Code:
